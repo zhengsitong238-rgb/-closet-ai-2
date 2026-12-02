@@ -1,0 +1,114 @@
+/* ============================================================
+   Closet AI 2.0 — Design Tokens
+   Editorial · Minimal · Natural · Refined · Timeless
+   Wear More, Buy Better.
+   ============================================================ */
+
+:root {
+  /* ---- Surface / 奶油白 · 暖白 · 浅米 · 暖灰 ---- */
+  --c-canvas: #f7f4ed;
+  --c-paper: #fdfbf6;
+  --c-sand: #f1eadd;
+  --c-sand-deep: #e8dfcd;
+  --c-mist: #ece8df;
+  --c-warm-gray: #e4dfd5;
+
+  /* ---- Ink / 深灰褐文字 ---- */
+  --c-ink: #3a342d;
+  --c-ink-soft: #6b6155;
+  --c-ink-faint: #8b8073;
+  --c-muted: #9a9083;
+
+  /* ---- Accent / 橄榄绿 · 暖棕 ---- */
+  --c-olive: #5c6b4f;
+  --c-olive-deep: #45523a;
+  --c-olive-wash: #e9ede3;
+  --c-brown: #8a6a4f;
+  --c-brown-deep: #6d513b;
+  --c-brown-wash: #f2eae0;
+  --c-clay: #a06b57;
+
+  /* ---- Lines ---- */
+  --c-line: #ded7ca;
+  --c-line-soft: #ebe5da;
+  --c-line-strong: #c9bfae;
+
+  /* ---- Type ---- */
+  --font-display: 'Cormorant Garamond', 'Times New Roman', 'Songti SC', 'STSong', serif;
+  --font-body: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+
+  --fs-display: clamp(56px, 7.6vw, 108px);
+  --fs-h1: clamp(44px, 5.4vw, 76px);
+  --fs-h2: clamp(30px, 3.2vw, 46px);
+  --fs-h3: 22px;
+  --fs-body: 14px;
+  --fs-small: 12px;
+  --fs-micro: 10px;
+
+  --lh-tight: 1.02;
+  --lh-snug: 1.2;
+  --lh-body: 1.9;
+
+  --ls-display: -0.035em;
+  --ls-label: 0.2em;
+
+  /* ---- Space ---- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  --page-max: 1320px;
+  --page-gutter: 48px;
+
+  /* ---- Form ---- */
+  --radius: 2px;
+  --shadow-soft: 0 18px 48px rgba(58, 52, 45, 0.07);
+
+  /* ---- Legacy aliases (保持旧样式兼容) ---- */
+  --bg: var(--c-canvas);
+  --paper: var(--c-paper);
+  --oat: var(--c-sand);
+  --ink: var(--c-ink);
+  --ink-soft: var(--c-ink-soft);
+  --muted: var(--c-muted);
+  --line: var(--c-line);
+  --line-soft: var(--c-line-soft);
+  --olive: var(--c-olive);
+  --brown: var(--c-brown);
+  --serif: var(--font-display);
+  --sans: var(--font-body);
+}
+
+/* ---- Typographic primitives ---- */
+.u-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+}
+
+.u-label {
+  font-family: var(--font-body);
+  font-size: var(--fs-micro);
+  font-weight: 500;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--c-olive);
+}
+
+.u-rule {
+  height: 1px;
+  border: 0;
+  background: var(--c-line);
+}
+
+.u-measure {
+  max-width: 62ch;
+}
